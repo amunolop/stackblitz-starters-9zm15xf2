@@ -1,0 +1,39 @@
+<div class="viewport">
+  <div class="page">
+    <div class="header">
+      Fraud Center – Notificaciones Calculadora
+      <a class="home" href="#" aria-label="Inicio"></a> 
+    </div>
+
+    <div class="requestTitle">
+      <span class="caret">&gt;</span>
+      <span>Datos de la petición:</span>
+      <span class="line" aria-hidden="true"></span>
+    </div>
+
+    <div class="topRow">
+      <div class="panel">
+        <hfraud-notificacion-search-document
+          (searchRequested)="search($event)">
+        </hfraud-notificacion-search-document>
+      </div>
+
+      <div class="panel">
+        <hfraud-notification-score-document
+          (scoreRequested)="score($event)">
+        </hfraud-notification-score-document>
+      </div>
+    </div>
+
+    <div class="resultsRow">
+      <hfraud-notification-results-document
+        [results]="results">
+      </hfraud-notification-results-document>
+    </div>
+
+    <div class="pagerRow" aria-label="Paginación">
+      <button class="pagerBtn prev" type="button" aria-label="Anterior"></button>
+      <button class="pagerBtn next" type="button" aria-label="Siguiente"></button>
+    </div>
+  </div>
+</div>

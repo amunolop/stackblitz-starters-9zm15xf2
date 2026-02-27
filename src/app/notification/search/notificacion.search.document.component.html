@@ -1,0 +1,54 @@
+<div class="panelTitle">
+  <span class="main">Datos de búsqueda de notificaciones:</span>
+  <span class="sub">(margen de un mes de búsqueda y paginación)</span>
+  <span class="line" aria-hidden="true"></span>
+</div>
+
+<div class="searchForm">
+  <label class="req" for="fechaDesde">Fecha desde notificación</label>
+  <input
+    id="fechaDesde"
+    class="control"
+    type="text"
+    [(ngModel)]="model.fechaDesde"
+    name="fechaDesde"
+  />
+
+  <label class="req" for="grupo">Grupo</label>
+  <select
+    id="grupo"
+    class="control"
+    [(ngModel)]="model.grupo"
+    name="grupo"
+  >
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="TODOS">1/2/3/TODOS</option>
+  </select>
+
+  <label class="req" for="fechaHasta">Fecha hasta notificación</label>
+  <input
+    id="fechaHasta"
+    class="control"
+    type="text"
+    [(ngModel)]="model.fechaHasta"
+    name="fechaHasta"
+  />
+
+  <label class="req" for="gestionado">Gestionado</label>
+  <select
+    id="gestionado"
+    class="control"
+    [(ngModel)]="model.gestionado"
+    name="gestionado"
+  >
+    <option value="SI">SI</option>
+    <option value="NO">NO</option>
+    <option value="TODOS">SI/NO/TODOS</option>
+  </select>
+</div>
+
+<div class="actions">
+  <button type="button" class="btnSearch" (click)="requestSearch()">Buscar</button>
+</div>
